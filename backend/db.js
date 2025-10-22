@@ -1,16 +1,16 @@
-const mysql = require("mysql2");
+const mysql = require("mysql2/promise");
 
-const connection = mysql.createConnection({
-  host: "localhost",
+// Cria um pool de conexões (recomendado para apps modernos)
+const db = mysql.createPool({
+  host: "127.0.0.1",
   user: "root",
   password: "",
   database: "cadastro_db",
-  multipleStatements: true 
+  multipleStatements: true,
 });
 
-connection.connect((err) => {
-  if (err) throw err;
-  console.log("Conectado ao MySQL!");
-});
+db.getConnection()
+  .then(() => console.log("✅ Conectado ao MySQL!"))
+  .catch((err) => console.error("❌ Erro ao conectar ao MySQL:", err.message));
 
-module.exports = connection;
+module.exports = db;

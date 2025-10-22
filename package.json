@@ -1,0 +1,26 @@
+{
+  "name": "cadastro-usuario",
+  "version": "1.0.0",
+  "description": "Este é um sistema completo de cadastro de usuários com frontend em React e backend em Node.js. A aplicação permite cadastrar, listar, filtrar, alterar status e excluir usuários, com dados armazenados em um banco de dados MySQL.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raquelalberti/cadastro-usuario.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/raquelalberti/cadastro-usuario/issues"
+  },
+  "homepage": "https://github.com/raquelalberti/cadastro-usuario#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3"
+  }
+}
